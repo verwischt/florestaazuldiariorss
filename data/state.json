@@ -1,5 +1,6 @@
 {
   "knownDocumentIds": [
+    "1326",
     "1325",
     "1324",
     "1323",
@@ -36,6 +37,15 @@
     "1292"
   ],
   "items": [
+    {
+      "documento": "1326",
+      "envio": "2026-12-02T10:39:23",
+      "anoedicao": "20",
+      "arquivoa4": "2026_12_021326002651",
+      "observacao": "-AVISO DE DISPENSA Nº 71/2026 PROCESSO ADMINISTRATIVO Nº 104/2026.\n-DESPACHO DE REVOGAÇÃO DE PROCESSO LICITATÓRIO - DISPENSA N° 69/2026 PROCESSO ADMINISTRATIVO N° 102/2026.",
+      "title": "AVISO DE DISPENSA Nº 71/2026 PROCESSO ADMINISTRATIVO Nº 104/2026.",
+      "resumo": ""
+    },
     {
       "documento": "1325",
       "envio": "2026-11-30T18:05:04",
@@ -324,5 +334,5 @@
       "title": "DECRETO N. 044.2026 REPUBLICAÇÃO POR INCORREÇÃO - INSTITUI E REGULAMENTA O FUNCIONAMENTO DO CENTRO DE ATENDIMENTO EDUCACIONAL ESPECIALIZADO DE FLORESTA AZUL – CAEE"
     }
   ],
-  "lastChangedAt": "2026-11-30T23:28:46.249Z"
+  "lastChangedAt": "2026-12-03T12:42:19.707Z"
 }
