@@ -1,5 +1,6 @@
 {
   "knownDocumentIds": [
+    "1329",
     "1328",
     "1327",
     "1326",
@@ -39,6 +40,15 @@
     "1292"
   ],
   "items": [
+    {
+      "documento": "1329",
+      "envio": "2026-12-17T12:10:55",
+      "anoedicao": "20",
+      "arquivoa4": "2026_12_171329002651",
+      "observacao": "-LEI Nº 6 1 4 DE 17 DE DEZEMBRO DE 2026. ESTIMA AS RECEITAS E FIXA AS DESPESAS DO ORÇAMENTO ANUAL DO MUNICÍPIO DE FLORESTA AZUL, PARA O EXERCÍCIO DE 2027.",
+      "title": "LEI Nº 6 1 4 DE 17 DE DEZEMBRO DE 2026. ESTIMA AS RECEITAS E FIXA AS DESPESAS DO ORÇAMENTO ANUAL DO MUNICÍPIO DE FLORESTA AZUL, PARA O EXERCÍCIO DE 2027.",
+      "resumo": ""
+    },
     {
       "documento": "1328",
       "envio": "2026-12-07T14:58:45",
@@ -240,7 +250,8 @@
       "anoedicao": "20",
       "arquivoa4": "2026_10_261306002651",
       "observacao": "-AVISO DE DISPENSA Nº 64/2026 PROCESSO ADMINISTRATIVO Nº 94/2026 - CONTRATAÇÃO DE PESSOA JURÍDICA OU FÍSICA PARA PRESTAÇÃO DE SERVIÇOS DE RECREAÇÃO, ANIMAÇÃO E ENTRETENIMENTO INFANTIL, INCLUINDO A REALIZAÇÃO DE BRINCADEIRAS, ATIVIDADES LÚDICAS E INTERATIVAS, DINÂMICAS RECREATIVAS E OUTRAS AÇÕES VOLTADAS AO PÚBLICO INFANTIL, PARA ATENDER ÀS NECESSIDADES DA REALIZAÇÃO DA FESTA DAS CRIANÇAS DO MUNICÍPIO DE FLORESTA AZUL – BAHIA.",
-      "title": "AVISO DE DISPENSA Nº 64/2026 PROCESSO ADMINISTRATIVO Nº 94/2026 - CONTRATAÇÃO DE PESSOA JURÍDICA OU FÍSICA PARA PRESTAÇÃO DE SERVIÇOS DE RECREAÇÃO, ANIMAÇÃO E ENTRETENIMENTO INFANTIL, INCLUINDO A REALIZAÇÃO DE BRINCADEIR"
+      "title": "AVISO DE DISPENSA Nº 64/2026 PROCESSO ADMINISTRATIVO Nº 94/2026 - CONTRATAÇÃO DE PESSOA JURÍDICA OU FÍSICA PARA PRESTAÇÃO DE SERVIÇOS DE RECREAÇÃO, ANIMAÇÃO E ENTRETENIMENTO INFANTIL, INCLUINDO A REALIZAÇÃO DE BRINCADEIR",
+      "resumo": "- **Aviso de Dispensa de Licitação nº 64/2026 (Processo Administrativo nº 94/2026)**:"
     },
     {
       "documento": "1305",
@@ -272,7 +283,8 @@
       "anoedicao": "20",
       "arquivoa4": "2026_10_211302002651",
       "observacao": "-Fica nomeada a Sra. JUCIRLANY RODRIGUES RIBEIRO, para exercer o cargo de SECRETÁRIA MUNICIPAL DE ADMINISTRAÇÃO E FINANÇAS, símbolo CC1, de acordo com o plano de cargos e salários.",
-      "title": "Fica nomeada a Sra. JUCIRLANY RODRIGUES RIBEIRO, para exercer o cargo de SECRETÁRIA MUNICIPAL DE ADMINISTRAÇÃO E FINANÇAS, símbolo CC1, de acordo com o plano de cargos e salários."
+      "title": "Fica nomeada a Sra. JUCIRLANY RODRIGUES RIBEIRO, para exercer o cargo de SECRETÁRIA MUNICIPAL DE ADMINISTRAÇÃO E FINANÇAS, símbolo CC1, de acordo com o plano de cargos e salários.",
+      "resumo": "- **Decreto nº 051/2026**: Nomeia a Sra. Jucirlany Rodrigues Ribeiro para exercer o cargo de Secretária Municipal de Administração e Finanças (símbolo CC1)."
     },
     {
       "documento": "1301",
@@ -280,7 +292,8 @@
       "anoedicao": "20",
       "arquivoa4": "2026_10_201301002651",
       "observacao": "-AVISO DE DISPENSA Nº 63/2026 PROCESSO ADMINISTRATIVO Nº 93/2026 - CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA PRESTAÇÃO DE SERVIÇOS DE LOCAÇÃO, MONTAGEM, DESMONTAGEM E ASSISTÊNCIA TÉCNICA DE BRINQUEDOS RECREATIVOS, ACOMPANHADOS DE MONITORES DEVIDAMENTE QUALIFICADOS, COM O OBJETIVO DE GARANTIR A PLENA EFICIÊNCIA, SEGURANÇA E ORGANIZAÇÃO DOS EVENTOS PROMOVIDOS PELA SECRETARIA MUNICIPAL DE EDUCAÇÃO, EM ESPECIAL DAS ATIVIDADES COMEMORATIVAS AO DIA DAS CRIANÇAS QUE ACONTECERÁ NO DIA 30 DE OUTUBRO DE 2026.",
-      "title": "AVISO DE DISPENSA Nº 63/2026 PROCESSO ADMINISTRATIVO Nº 93/2026 - CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA PRESTAÇÃO DE SERVIÇOS DE LOCAÇÃO, MONTAGEM, DESMONTAGEM E ASSISTÊNCIA TÉCNICA DE BRINQUEDOS RECREATIVOS, ACOMPAN"
+      "title": "AVISO DE DISPENSA Nº 63/2026 PROCESSO ADMINISTRATIVO Nº 93/2026 - CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA PRESTAÇÃO DE SERVIÇOS DE LOCAÇÃO, MONTAGEM, DESMONTAGEM E ASSISTÊNCIA TÉCNICA DE BRINQUEDOS RECREATIVOS, ACOMPAN",
+      "resumo": "- **Aviso de Dispensa de Licitação Nº 63/2026 (Processo Administrativo Nº 93/2026)**:\n  - **Objeto**: Contratação de empresa especializada em locação, montagem, desmontagem e assistência técnica de brinquedos recreativos com monitores qualificados, destinados aos eventos da Secretaria Municipal de Educação, em especial às comemorações do Dia das Crianças.\n  - **Data e Horário**: 23 de outubro de 2026, às 09:00h.\n  - **Critério de Julgamento**: Menor preço por lote (abrangendo 27 itens de brinquedos e atrações recreativas).\n  - **Envio de Propostas**: Encaminhamento pelo e-mail `licitacoesecontratosa@gmail.com` ou protocolo presencial na Prefeitura Municipal"
     },
     {
       "documento": "1300",
@@ -355,5 +368,5 @@
       "title": "DECRETO N. 044.2026 REPUBLICAÇÃO POR INCORREÇÃO - INSTITUI E REGULAMENTA O FUNCIONAMENTO DO CENTRO DE ATENDIMENTO EDUCACIONAL ESPECIALIZADO DE FLORESTA AZUL – CAEE"
     }
   ],
-  "lastChangedAt": "2026-12-17T01:30:28.631Z"
+  "lastChangedAt": "2026-12-17T16:49:54.790Z"
 }
