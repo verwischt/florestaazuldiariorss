@@ -1,5 +1,6 @@
 {
   "knownDocumentIds": [
+    "1339",
     "1338",
     "1337",
     "1336",
@@ -49,6 +50,15 @@
     "1292"
   ],
   "items": [
+    {
+      "documento": "1339",
+      "envio": "2026-12-28T14:45:22",
+      "anoedicao": "20",
+      "arquivoa4": "2026_12_281339002651",
+      "observacao": "-DECRETO Nº 059 DE 28 DE DEZEMBRO DE 2026. ‘’APROVA O QUADRO DE DETALHAMENTO DA DESPESA – QDD PARA EXERCÍCIO FINANCEIRO DE 2027 E DÁ OUTRAS PROVIDÊNCIAS. ’’\n-DECRETO N.º 060 DE 28 DE DEZEMBRO DE 2026. ESTABELECE A PROGRAMAÇÃO FINANCEIRA, O DESDOBRAMENTO DAS RECEITAS E O CRONOGRAMA DE EXECUÇÃO MENSAL DE DESEMBOLSO, RELATIVAMENTE AO EXERCÍCIO FINANCEIRO DE 2027.",
+      "title": "DECRETO Nº 059 DE 28 DE DEZEMBRO DE 2026. ‘’APROVA O QUADRO DE DETALHAMENTO DA DESPESA – QDD PARA EXERCÍCIO FINANCEIRO DE 2027 E DÁ OUTRAS PROVIDÊNCIAS. ’’",
+      "resumo": ""
+    },
     {
       "documento": "1338",
       "envio": "2026-12-23T14:32:45",
@@ -473,5 +483,5 @@
       "resumo": "- **Republicação do Decreto Nº 044/2026**: Institui e regulamenta o funcionamento do Centro de Atendimento Educacional Especializado de Floresta"
     }
   ],
-  "lastChangedAt": "2026-12-24T17:20:37.574Z"
+  "lastChangedAt": "2026-12-28T20:54:25.514Z"
 }
