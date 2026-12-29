@@ -1,5 +1,6 @@
 {
   "knownDocumentIds": [
+    "1340",
     "1339",
     "1338",
     "1337",
@@ -50,6 +51,15 @@
     "1292"
   ],
   "items": [
+    {
+      "documento": "1340",
+      "envio": "2026-12-29T13:46:44",
+      "anoedicao": "20",
+      "arquivoa4": "2026_12_291340002651",
+      "observacao": "-RESULTADO FINAL – EDITAL DE PREMIAÇÃO Nº 01/2026 PRÊMIO MEMÓRIA VIVA\n-RESULTADO FINAL – EDITAL PARA EXECUÇÃO CULTURAL Nº 02/2026.",
+      "title": "RESULTADO FINAL – EDITAL DE PREMIAÇÃO Nº 01/2026 PRÊMIO MEMÓRIA VIVA",
+      "resumo": ""
+    },
     {
       "documento": "1339",
       "envio": "2026-12-28T14:45:22",
@@ -483,5 +493,5 @@
       "resumo": "- **Republicação do Decreto Nº 044/2026**: Institui e regulamenta o funcionamento do Centro de Atendimento Educacional Especializado de Floresta"
     }
   ],
-  "lastChangedAt": "2026-12-28T20:54:25.514Z"
+  "lastChangedAt": "2026-12-29T18:11:04.474Z"
 }
