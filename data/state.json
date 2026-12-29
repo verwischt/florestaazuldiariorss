@@ -1,5 +1,6 @@
 {
   "knownDocumentIds": [
+    "1341",
     "1340",
     "1339",
     "1338",
@@ -51,6 +52,15 @@
     "1292"
   ],
   "items": [
+    {
+      "documento": "1341",
+      "envio": "2026-12-29T16:49:02",
+      "anoedicao": "20",
+      "arquivoa4": "2026_12_291341002651",
+      "observacao": "-DECRETO N. 062.2026 - NOMEIA LUÍS ALBERTO SANTOS ARAÚJO PARA O CARGO DE ASSESSOR DE SECRETARIA I E DÁ OUTRAS PROVIDÊNCIAS”.",
+      "title": "DECRETO N. 062.2026 - NOMEIA LUÍS ALBERTO SANTOS ARAÚJO PARA O CARGO DE ASSESSOR DE SECRETARIA I E DÁ OUTRAS PROVIDÊNCIAS”.",
+      "resumo": "- **Decreto Municipal nº 062/2026**: Nomeia Luis Alberto Santos Araujo para o cargo em comissão de Assessor de Secretaria I (símbolo CC2), com lotação na Secretaria de Administração e Finanças e efeitos retroativos a 1º de dezembro de 2026."
+    },
     {
       "documento": "1340",
       "envio": "2026-12-29T13:46:44",
@@ -493,5 +503,5 @@
       "resumo": "- **Republicação do Decreto Nº 044/2026**: Institui e regulamenta o funcionamento do Centro de Atendimento Educacional Especializado de Floresta"
     }
   ],
-  "lastChangedAt": "2026-12-29T18:11:04.474Z"
+  "lastChangedAt": "2026-12-29T23:48:11.123Z"
 }
