@@ -1,5 +1,6 @@
 {
   "knownDocumentIds": [
+    "1343",
     "1342",
     "1341",
     "1340",
@@ -53,6 +54,15 @@
     "1292"
   ],
   "items": [
+    {
+      "documento": "1343",
+      "envio": "2026-12-31T08:58:48",
+      "anoedicao": "20",
+      "arquivoa4": "2026_12_311343002651",
+      "observacao": "-EXTRATO DO CONTRATO nº. 300/2026\n-EXTRATO DO CONTRATO nº. 301/2026\n-EXTRATO DO CONTRATO nº. 302/2026\n-EXTRATO DO CONTRATO nº. 303/2026\n-EXTRATO DO CONTRATO nº. 331/2026\n-EXTRATO DO CONTRATO nº. 332/2026\n-EXTRATO DO CONTRATO nº. 333/2026\n-EXTRATO DO CONTRATO nº. 334/2026\n-EXTRATO DO CONTRATO nº. 335/2026\n-EXTRATO DO CONTRATO nº. 336/2026\n-EXTRATO DO CONTRATO nº. 337/2026\n-EXTRATO DO CONTRATO nº. 338/2026\n-EXTRATO DO CONTRATO nº. 339/2026\n-EXTRATO DO CONTRATO nº. 340/2026\n-EXTRATO DO CONTRATO nº. 341/2026\n-EXTRATO DO CONTRATO nº. 342/2026\n-EXTRATO DO CONTRATO nº. 343/2026\n-EXTRATO DO CONTRATO nº. 344/2026\n-EXTRATO DO CONTRATO nº. 345/2026\n-EXTRATO DO CONTRATO nº. 346/2026\n-EXTRATO DO CONTRATO nº. 347/2026\n-EXTRATO DO CONTRATO nº. 348/2026\n-EXTRATO DO CONTRATO nº. 349/2026\n-EXTRATO DO CONTRATO nº. 350/2026\n-EXTRATO DO CONTRATO nº. 351/2026\n-EXTRATO DO CONTRATO nº. 352/2026\n-EXTRATO DO CONTRATO nº. 353/2026\n-EXTRATO DO CONTRATO nº. 354/2026",
+      "title": "EXTRATO DO CONTRATO nº. 300/2026",
+      "resumo": "- **Contrato nº 300/2026**: Contratação de Ramos & Rangel Comércio Derivados de Petróleo LTDA para fornecimento de"
+    },
     {
       "documento": "1342",
       "envio": "2026-12-30T08:30:57",
@@ -513,5 +523,5 @@
       "resumo": "- **Republicação do Decreto Nº 044/2026**: Institui e regulamenta o funcionamento do Centro de Atendimento Educacional Especializado de Floresta"
     }
   ],
-  "lastChangedAt": "2026-12-30T17:47:35.598Z"
+  "lastChangedAt": "2026-12-31T17:57:50.337Z"
 }
